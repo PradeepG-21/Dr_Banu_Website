@@ -1,0 +1,96 @@
+$breakpoint-tablet: 1199px;
+$breakpoint-phone: 809px;
+
+.Clinic {
+    position: relative;
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 85px 60px 92px 60px;
+}
+
+.clinic-container {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    height: fit-content;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    overflow: visible;
+    gap: 40px;
+
+    @media (max-width: $breakpoint-tablet) {
+        flex-direction: column-reverse;
+    }
+}
+
+.text-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: center;
+    gap: 32px;
+    text-wrap: wrap;
+    flex: 1; /* Allow text to take remaining space */
+    // max-width: 600px;
+}
+
+.text-content {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    gap: 24px;
+
+    @media (max-width: $breakpoint-tablet) {
+        align-items: center;
+        text-align: center;
+        h4 {
+            text-align: center;
+        }
+    }
+}
+
+.map-container {
+    position: relative;
+    overflow: hidden;
+    height: 400px;
+    max-width: 550px;
+    width: 100%;
+    border-radius: 20px;
+
+}
+
+li {
+    // list-style-position:inside; /* Brings bullet inside the content area */
+    padding-left: 30px; /* Then add space */
+    // text-indent: 20px;
+    margin-bottom: 10px;
+    list-style: none;
+    position: relative;
+}
+
+li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #333; /* Bullet color */
+    font-weight: bold;
+}
+
+li:last-child {
+    margin-bottom: 0px;
+}
+
+.bold {
+    font-weight: bold;
+}

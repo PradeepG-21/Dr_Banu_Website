@@ -1,0 +1,155 @@
+$breakpoint-tablet: 1199px;
+$breakpoint-phone: 809px;
+
+.Hero {
+    position: relative;
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding: 152px 60px 100px 60px;
+
+    @media (max-width: $breakpoint-tablet) {
+        padding-top: 150px 0 0 0;
+    }
+}
+
+// @media (max-width: 1199px) and (min-width: 810px)
+
+.container {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    height: fit-content;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    overflow: visible;
+    
+    @media (max-width: $breakpoint-tablet) {
+        flex-direction: column;
+        justify-content: center;
+        gap: 50px;
+    }
+
+    .left-content {
+        position: relative;
+        width: 100%;
+        max-width: 588px;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: start;
+        gap: 38px;
+        color: black;
+
+        @media (max-width: $breakpoint-tablet) {
+            justify-content: center;
+            align-items: center;
+            max-width: 100%;
+            text-align: center;
+        }
+
+        .text {
+            position: relative;
+            width: 100%;
+            height: fit-content;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+
+            @media (max-width: $breakpoint-tablet) {
+                align-items: center;
+                justify-content: center;
+                // background-color: red;
+            }
+
+            .Heading {
+                width: 100%;
+                height: fit-content;
+                max-width: 700px;
+
+                @media (max-width: $breakpoint-tablet) {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                }
+            }
+
+            .description {
+                @media (max-width: $breakpoint-tablet) {
+                    width: 70%;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    text-align: center;
+                }
+            }
+        }
+
+        .Buttons {
+            width: 100%;
+            height: fit-content;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+            gap: 112px;
+
+            @media (max-width: $breakpoint-tablet) {
+                justify-content: center;
+            }
+        }
+    }
+  }
+  
+.hero-image {
+    position: relative;
+    overflow: hidden;
+    height: auto;
+    max-height: 550px;
+    width: 100%;
+    max-width: 550px;
+    border-radius: 20px;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit:cover;
+        object-position: 0 -60px;
+
+        @media (max-width: $breakpoint-tablet) {
+            object-position: 0 0px;
+        }
+    }
+}
+
+// @media (max-width: $breakpoint-tablet) {
+//     .container {
+//         flex-direction: column;
+//         gap: 50px;
+//     }
+//     .left-content {
+//         align-items: center;
+//         justify-content: center;
+
+//         .text {
+//             align-items: center;
+//             justify-content: center;
+
+//             .Heading {
+//                 align-items: center;
+//                 justify-content: center;
+//             }
+//         }
+
+//         // .Buttons {
+//         //     justify-content: center !important;
+//         // }
+//     }
+// }

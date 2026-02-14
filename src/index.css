@@ -1,0 +1,110 @@
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('../src/assets/fonts/PlayfairDisplay-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+}
+/* @font-face {
+  font-family: 'Playfair Display';
+  src: url('../src/assets/fonts/PlayfairDisplay-VariableFont_wght.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+} */
+
+@font-face {
+  font-family: 'Satoshi';
+  src: url('../src/assets/fonts/Satoshi-Variable.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+/* @font-face {
+  font-family: 'Satoshi';
+  src: url('../src/assets/fonts/Satoshi-Variable.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+} */
+
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-weight: 400;
+
+  color: black;
+  background-color: white;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Add this CSS reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-family: 'Playfair Display';
+  color: #03151A;
+  font: 500;
+  min-width: 810;
+  font-size: 60px;
+  letter-spacing: -0.02em;
+  line-height: 1.1em;
+}
+
+h2 {
+  font-family: 'Playfair Display';
+  color: #03151A;
+  font-weight: bold;
+  font-size: 44px;
+  letter-spacing: -0.01em;
+  line-height: 1.2em;
+}
+
+h4 {
+  font-family: 'Playfair Display';
+  color: black;
+  font-weight: 500;
+  font-size: 32px;
+  letter-spacing: 0em;
+  line-height: 1.3em;
+}
+
+h5 {
+  font-family: 'Satoshi';
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.4em;
+}
+
+h6 {
+  color: #03151A;
+  font-size: 18px;
+  line-height: 1.4em;
+  font-family: 'Satoshi';
+  font-weight: normal;
+}
+
+h7 {
+  color: #03151A;
+  font-size: 14px;
+  line-height: 1.4em;
+  font-family: 'Satoshi';
+  font-weight: normal;
+}
+
+p {
+  font-family: 'Satoshi';
+  font-size: 16px;
+  line-height: 1.4em;
+  font-size: 16px;
+}

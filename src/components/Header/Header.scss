@@ -1,0 +1,56 @@
+$breakpoint-tablet: 1198px;
+$breakpoint-phone: 809px;
+
+.Header {
+    width: 100%;
+    height: fit-content;
+    background-color: #002645;
+    color: white;
+    padding: 12px 60px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 5;
+
+    @media (max-width: $breakpoint-tablet) {
+        display: none;
+    }
+}
+
+.header-container {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.links {
+    width: fit-content;
+    height: fit-content;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 44px;
+}
+
+.header-router-link {
+    color: rgba($color: #ffffff, $alpha: 0.75);
+    text-decoration: none;
+    transition: color 0.2s ease-in-out;
+    &:hover {
+        color: #ffffff;
+    }
+}
+
+.header-nav-link {
+    color: rgba($color: #ffffff, $alpha: 0.75);
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+    
+    &:hover {
+        color: #ffffff;
+    }
+}

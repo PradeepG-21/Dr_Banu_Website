@@ -1,0 +1,52 @@
+$breakpoint-tablet: 1199px;
+$breakpoint-phone: 809px;
+
+.Accordion {
+    height: fit-content;
+    width: 80%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 25px;
+
+    background-color: #f5f5f5;
+    border-radius: 12px;
+
+    /* Disable text selection */
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+
+    @media (max-width: $breakpoint-phone) {
+        width: 100%;            
+    }
+
+    .heading-wrap {
+        width: 100%;
+        height: fit-content;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        transition: all 0.2s ease;
+        
+        &:hover {
+            opacity: 0.8;
+        }
+    }
+
+    .accordion-answer {
+        width: 100%;
+        
+        p {
+            margin: 0;
+            padding: 10px 0 0 0;
+            line-height: 1.5;
+        }
+    }
+}

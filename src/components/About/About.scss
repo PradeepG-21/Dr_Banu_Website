@@ -1,0 +1,108 @@
+$breakpoint-tablet: 1199px;
+$breakpoint-phone: 809px;
+
+.About {
+    position: relative;
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 85px 60px 92px 60px;
+
+    @media (max-width: $breakpoint-tablet) {
+        padding-top: 85px 0 0 0;
+    }
+}
+
+.about-container {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    height: fit-content;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    overflow: visible;
+    gap: 40px
+}
+
+.text-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: center;
+    gap: 32px;
+    text-wrap: wrap;
+    flex: 1; /* Allow text to take remaining space */
+    // max-width: 600px;
+}
+
+.text-content {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    gap: 24px;
+    text-align: justify;
+
+    @media (max-width: $breakpoint-phone) {
+        text-align: justify !important;
+    }
+
+    h2 {
+        @media (max-width: $breakpoint-tablet) {
+            text-align: center;
+        }
+    }
+}
+
+.about-image-container {
+    position: relative;
+    overflow: hidden;
+    height: 400px;
+    width: 550px;
+    border-radius: 20px;
+
+    @media (max-width: $breakpoint-tablet) {
+        display: none;
+    }
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+}
+
+li {
+    // list-style-position:inside; /* Brings bullet inside the content area */
+    padding-left: 30px; /* Then add space */
+    // text-indent: 20px;
+    margin-bottom: 10px;
+    list-style: none;
+    position: relative;
+}
+
+li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #333; /* Bullet color */
+    font-weight: bold;
+}
+
+li:last-child {
+    margin-bottom: 0px;
+}
+
+.bold {
+    font-weight: bold;
+}

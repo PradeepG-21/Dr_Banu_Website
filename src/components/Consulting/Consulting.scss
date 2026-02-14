@@ -1,0 +1,64 @@
+$breakpoint-tablet: 1199px;
+$breakpoint-phone: 809px;
+
+.Consulting {
+    position: relative;
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 85px 60px 92px 60px;
+}
+
+.consulting-container {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 52px;
+    overflow: visible;
+
+    .text {
+        width: 100%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+
+        @media (max-width: $breakpoint-phone) {
+            text-align: center;
+        }
+    }
+
+    .cards {
+        width: 100%;
+        height: fit-content;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
+
+.card-animation-div {
+    width: 347px;
+
+    @media (max-width: $breakpoint-phone) {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}

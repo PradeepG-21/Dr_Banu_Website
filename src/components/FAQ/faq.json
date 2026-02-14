@@ -1,0 +1,32 @@
+[
+    {
+        "id": "1",
+        "question": "What is your experience in surgical oncology?",
+        "answer": "Dr. Banu has 6 years of experience in the field of surgical oncology, specializing in complex oncological procedures. This includes cytoreductive surgeries, as well as minimally invasive techniques for cancers of the thyroid, gynecological cancers, and colorectal cancers. Dr. Banu’s approach is centered on providing personalized, cutting-edge care to ensure the best possible outcomes for each patient."
+    },
+    {
+        "id": "2",
+        "question": "How do I know if I need surgery for my cancer?",
+        "answer": "Not all cancers require surgery. The decision to undergo surgery depends on several factors, including the type and stage of cancer, as well as the treatment options available. During a consultation, Dr. Banu will thoroughly assess the diagnosis and determine the most effective course of treatment. Some cancers may require neoadjuvant treatments (such as chemotherapy or radiation) before surgery, while others may need adjuvant therapy post-surgery.  It is important for patients to visit Dr. Banu to understand their unique situation and decide the best course of action."
+    },
+    {
+        "id": "3",
+        "question": "What types of cancers do you specialize in?",
+        "answer": "Dr. Banu specializes in the treatment of a wide range of cancers, including head and neck cancers, breast and thyroid cancers, gastrointestinal cancers (such as esophageal, stomach, pancreatic, and colorectal cancers), gynecologic cancers (such as ovarian, endometrium, cervical, vaginal, vulval cancers), urological cancers (such as renal, urinary bladder, prostate, testicular, fenile cancers), musculoskeletal cancers, and thoracic malignancies. Dr. Banu is also highly skilled in advanced procedures such as HIPEC (Hyperthermic Intraperitoneal Chemotherapy) and PIPAC (Pressurized Intraperitoneal Aerosol Chemotherapy) for treating advanced abdominal cancers."
+    },
+    {
+        "id": "4",
+        "question": "How long does recovery take after cancer surgery?",
+        "answer": "The recovery period varies for each patient, depending on the stage of the cancer and the individual response to treatment. Dr. Banu takes a personalized approach to recovery, with timelines influenced by factors such as the type of surgery performed and whether additional treatments are necessary. Recovery can range from a few weeks to several months, and Dr. Banu works closely with patients to ensure a smooth and supportive recovery process."
+    },
+    {
+        "id": "5",
+        "question": "What kind of follow-up care do you offer after surgery?",
+        "answer": "Strict follow-up care is essential for early detection of any recurrences or complications. For the first three years following surgery, Dr. Banu recommends follow-up visits once a month initially, and then once every three months during the subsequent years. The follow-up plan may vary depending on the type of cancer and the patient's specific needs. Dr. Banu ensures that each patient receives tailored follow-up care and continuous support throughout their recovery."
+    },
+    {
+        "id": "6",
+        "question": "What should I bring to my consultation?",
+        "answer": "For the initial consultation, Dr. Banu requests that patients bring all previous medical records related to their condition. This includes diagnostic reports, imaging results (such as CT scans, MRIs, and biopsies), and any other relevant medical documentation. This information helps Dr. Banu assess the case comprehensively and plan the most appropriate treatment approach."
+    }
+]

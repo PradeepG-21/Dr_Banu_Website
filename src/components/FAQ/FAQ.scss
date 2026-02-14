@@ -1,0 +1,56 @@
+$breakpoint-tablet: 1199px;
+$breakpoint-phone: 809px;
+
+.FAQ {
+    position: relative;
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 85px 60px 100px 60px;
+    
+
+    .FAQ-container {
+        position: relative;
+        width: 100%;
+        max-width: 1200px;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: nowrap;
+        gap: 52px;
+        overflow: visible;
+
+        h2 {
+            @media (max-width: $breakpoint-tablet) {
+                text-align: center;
+            }
+        }
+
+        .accordion-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 1200px;
+            height: fit-content;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+
+            .accordion-div {
+                width: 100%;
+                height: fit-content;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+            }
+        }
+    }
+}

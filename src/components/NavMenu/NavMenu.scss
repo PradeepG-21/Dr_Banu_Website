@@ -1,0 +1,53 @@
+$breakpoint-tablet: 1199px;
+$breakpoint-phone: 809px;
+
+.NavMenu {
+    width: 100%;
+    height: fit-content;
+    background-color: #002645;
+    color: white;
+    padding: 12px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 5;
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+
+
+    @media (min-width: $breakpoint-tablet) {
+        display: none;
+    }
+}
+
+.menu-items {
+    width: 100%;
+    height: fit-content;
+    background-color: #002645;
+    color: white;
+    padding: 12px 60px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 4;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0px;
+    transform-origin: 100% 0%;
+}
+
+.menu-button {
+    z-index: 50;
+    cursor: pointer;
+}
+
+.nav-router-link {
+    color: rgba($color: #ffffff, $alpha: 0.75);
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+    text-decoration: none;
+}
